@@ -1,0 +1,80 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Rethink+Sans:ital,wght@0,400..800;1,400..800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+body {
+  scroll-behavior: smooth;
+}
+.none {
+  display: none;
+}
+.show {
+  display: block;
+}
+.white {
+  color: #ffff;
+}
+.big-font {
+  font-size: 4rem;
+}
+.mont {
+  font-family: "Montserrat", sans-serif;
+}
+.noto {
+  font-family: "Noto Sans JP", sans-serif;
+}
+.bold {
+  font-weight: bolder;
+}
+.l-bold {
+  font-weight: bold;
+}
+.rob {
+  font-family: "Roboto", sans-serif;
+}
+.pop {
+  font-family: "Poppins", sans-serif;
+}
+.rob-mono {
+  font-family: "Roboto Mono", monospace;
+}
+.cursive {
+  font-family: "Dancing Script", cursive;
+}
+.ret {
+  font-family: "Rethink Sans", sans-serif;
+}
+.sans {
+  font-family: "Source Sans Pro";
+}
+
+.grad {
+  background: #3ca55c; /* fallback for old browsers */
+  background: -webkit-linear-gradient(
+    to right,
+    #b5ac49,
+    #3ca55c
+  ); /* Chrome 10-25, Safari 5.1-6 */
+  background: linear-gradient(
+    to right,
+    #b5ac49,
+    #3ca55c
+  ); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+}
